@@ -37,7 +37,10 @@ export function useSmoothScroll({ paused = false } = {}) {
   return useCallback((target) => {
     const el = typeof target === "string" ? document.getElementById(target) : target;
     if (lenisRef.current) {
-      lenisRef.current.scrollTo(el ?? 0, { duration: 1.4 });
+      // Resolve to an absolute number from the real scroll position, so a
+      // click during an in-flight scroll can't land on a stale offset.
+      const y = el ? el.getBoundingClientRect().top + window.scrollY : 0;
+      lenisRef.current.scrollTo(y, { duration: 1.4, force: true });
     } else if (el) {
       el.scrollIntoView({ behavior: "smooth" });
     }
