@@ -26,8 +26,6 @@ export default function Hero() {
         .from(hussain.chars, { yPercent: -110, duration: 1.2, stagger: { each: 0.05, from: "end" } }, 0.3)
         .from(".hero-figure", { yPercent: 25, opacity: 0, duration: 1.6 }, 0.35)
         .from(".hero-first", { opacity: 0, x: -30, duration: 1 }, 0.6)
-        .from(".hero-meta > *", { opacity: 0, y: -20, stagger: 0.1, duration: 1 }, 0.7)
-        .from(".hero-chip", { scale: 0, rotate: -12, opacity: 0, stagger: 0.12, duration: 1, ease: "back.out(2)" }, 1)
         .from(".hero-bottom > *", { opacity: 0, y: 40, stagger: 0.12, duration: 1.1 }, 0.9);
 
       return () => {
@@ -117,19 +115,8 @@ export default function Hero() {
       </div>
       <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[4] h-[280px] bg-gradient-to-b from-ink/0 to-ink to-80%" />
 
-      {/* Meta row */}
-      <div className="hero-meta relative z-[6] flex flex-wrap items-center justify-between gap-4 pt-6 pr-16 md:pt-9 lg:pr-0">
-        <div className="inline-flex items-center gap-2.5 rounded-full border border-line bg-card/80 px-4 py-2 text-sm text-soft backdrop-blur">
-          <span className="animate-pulse-dot size-2 rounded-full bg-lime shadow-[0_0_12px_#d4ff3f]" />
-          Currently @ {profile.company}
-        </div>
-        <p className="m-0 hidden text-sm tracking-[0.08em] text-muted uppercase sm:block">
-          {profile.location} — Portfolio 2026
-        </p>
-      </div>
-
       {/* Giant name */}
-      <h1 className="relative m-0 mt-10 font-semibold md:mt-11">
+      <h1 className="relative m-0 mt-[110px] font-semibold md:mt-[126px]">
         <span className="hero-first relative z-[2] mb-2.5 flex items-center gap-4 text-lg font-normal text-soft md:text-[22px]">
           <span className="h-0.5 w-14 bg-lime" />
           {profile.firstName}
@@ -143,14 +130,6 @@ export default function Hero() {
           <span data-depth="30" className="block">
             <span className="hero-hussain text-outline-strong block text-[15.5vw] leading-[0.8] tracking-[-0.06em]">HUSSAIN</span>
           </span>
-        </span>
-
-        <span className="hero-chip absolute top-[58%] left-[2%] z-[6] hidden items-center gap-2.5 rounded-2xl border border-line bg-card/90 px-4 py-3 text-sm font-medium backdrop-blur md:inline-flex">
-          <img src="/images/stack/next.webp" alt="" className="size-6 object-contain" />
-          Next.js 15 · TypeScript
-        </span>
-        <span className="hero-chip absolute top-[8%] right-[6%] z-[6] hidden rotate-[4deg] rounded-2xl bg-lime px-4 py-3 text-sm font-semibold text-ink md:inline-block">
-          GSAP motion ✦
         </span>
       </h1>
 

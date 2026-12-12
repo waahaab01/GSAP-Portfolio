@@ -1,25 +1,53 @@
 // Content from the resume. Logos live in /public/images/stack.
+// Lighthouse figures: desktop lab audit of the FxAlgoHub landing page.
 export const metrics = [
   {
-    value: 38,
-    suffix: "%",
-    title: "Faster load times",
-    text: "Next.js 15 SSR, Core Web Vitals and metadata pipelines at KarayDaar.com",
+    value: 98,
+    suffix: "/100",
+    title: "Lighthouse performance",
+    text: "FxAlgoHub landing page, with a perfect 100 for accessibility",
     tone: "lime",
   },
   {
-    value: 25,
-    suffix: "%",
-    title: "Lower endpoint latency",
-    text: "MongoDB query and caching optimisation on high-volume APIs",
+    value: 0.9,
+    decimals: 1,
+    suffix: "s",
+    title: "Largest Contentful Paint",
+    text: "Hero on screen in under a second, with near-zero layout shift (CLS 0.001)",
     tone: "paper",
   },
   {
-    label: "Live",
-    title: "Real-time by default",
-    text: "Socket.io messaging and notification pipelines secured with role-based JWT",
+    value: 1.6,
+    decimals: 1,
+    suffix: "×",
+    title: "Faster page loads",
+    text: "Next.js 15 SSR and asset work at KarayDaar.com cut load time by 38%",
     tone: "dark",
   },
+  {
+    value: 1.3,
+    decimals: 1,
+    suffix: "×",
+    title: "Quicker API responses",
+    text: "MongoDB query and caching optimisation cut endpoint latency by 25%",
+    tone: "dark",
+  },
+];
+
+// Core Web Vitals thresholds ("good" per Google) and the SEO toolkit.
+export const webVitals = [
+  { name: "LCP", label: "Loading", target: "< 2.5s", best: "0.9s", fill: 0.92 },
+  { name: "INP", label: "Interactivity", target: "< 200ms", fill: 0.86 },
+  { name: "CLS", label: "Visual stability", target: "< 0.1", best: "0.001", fill: 0.98 },
+];
+
+export const seoPractices = [
+  "SSR / SSG with the App Router",
+  "Dynamic metadata & Open Graph",
+  "Sitemaps, robots & canonical URLs",
+  "Semantic, accessible HTML",
+  "Optimised images & fonts",
+  "Code-splitting & lazy loading",
 ];
 
 export const featuredSkill = {

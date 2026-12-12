@@ -8,28 +8,13 @@ import MagneticButton from "../components/ui/MagneticButton";
 import Chip from "../components/ui/Chip";
 
 function ProjectVisual({ project, tilt }) {
-  const inner = project.image ? (
+  const inner = (
     <img
       src={project.image}
       alt={`${project.title} screenshot`}
       loading="lazy"
       className="proj-img block aspect-[16/10] w-full rounded-[20px] object-cover"
     />
-  ) : (
-    // Designed placeholder until a screenshot is added to /public/images/projects.
-    <div className="proj-img relative flex aspect-[16/10] w-full flex-col justify-between overflow-hidden rounded-[20px] bg-raised p-8">
-      <div className="flex gap-1.5">
-        <span className="size-3 rounded-full bg-line-strong" />
-        <span className="size-3 rounded-full bg-line-strong" />
-        <span className="size-3 rounded-full bg-line-strong" />
-      </div>
-      <p className="m-0 text-[clamp(32px,4vw,56px)] leading-[0.95] font-semibold tracking-[-0.04em]">
-        PreConstruction
-        <br />
-        <span className="text-lime">Estimation</span>
-      </p>
-      <div className="absolute -right-16 -bottom-16 size-64 rounded-full border border-dashed border-line-strong" />
-    </div>
   );
 
   return (
