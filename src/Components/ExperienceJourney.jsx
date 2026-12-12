@@ -3,6 +3,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
+import { colors } from "../theme";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -78,7 +79,7 @@ const Experience = () => {
         "REST API",
         "Version Control",
       ],
-      color: "#00FF7F",
+      color: colors.accent,
     },
     {
       id: 2,
@@ -92,7 +93,7 @@ const Experience = () => {
         "GSAP",
         "UI/UX Design",
       ],
-      color: "#00FF7F",
+      color: colors.accent,
     },
     {
       id: 3,
@@ -108,7 +109,7 @@ const Experience = () => {
         "AWS",
         "JWT",
       ],
-      color: "#00FF7F",
+      color: colors.accent,
     },
   ];
 
@@ -125,15 +126,15 @@ const Experience = () => {
           display: inView ? "none" : "block",
         }}
         transition={{ duration: 0.6 }}
-        className="absolute z-10 bg-black top-0 h-screen w-full flex items-center justify-center"
+        className="absolute z-10 bg-ink top-0 h-screen w-full flex items-center justify-center"
       >
-        <h1 className="md:text-[15vw] text-6xl sm:text-7xl text-center text-[#00FF7F] font-bold">
+        <h1 className="md:text-[15vw] text-6xl sm:text-7xl text-center text-gradient font-bold">
           Experience
         </h1>
       </motion.div>
 
-      <h1 className="uppercase text-3xl sm:text-5xl md:text-6xl text-center font-bold text-white mt-10 md:mt-0 md:max-w-full w-[96%]">
-        My Experience <span className="text-[#00FF7F]">Journey</span>
+      <h1 className="uppercase text-3xl sm:text-5xl md:text-6xl text-center font-bold text-fg mt-10 md:mt-0 md:max-w-full w-[96%]">
+        My Experience <span className="text-gradient">Journey</span>
       </h1>
 
       {/* Cards Container */}
@@ -145,7 +146,7 @@ const Experience = () => {
         <div className="absolute md:top-1/2 top-[99%] left-0 right-0 md:h-[6px] h-[4px] -translate-y-1/2 z-0 rounded-full overflow-hidden">
           <div
             ref={lineRef}
-            className="h-full bg-gray-500 w-0 rounded-full shadow-[0_0_20px_rgba(30,64,175,0.6)]"
+            className="h-full bg-brand-gradient w-0 rounded-full shadow-[0_0_20px_rgba(124,92,255,0.6)]"
           ></div>
         </div>
 
@@ -155,20 +156,19 @@ const Experience = () => {
             className="exp-card w-full md:w-screen flex items-center justify-center py-10 px-4 sm:px-6 md:px-10"
           >
             <div
-              className="relative w-full max-w-[95%] sm:max-w-[600px] md:max-w-[800px] bg-black border-2 border-[#00FF7F] rounded-3xl shadow-xl p-6 sm:p-8 md:p-10 flex flex-col justify-between transition-transform duration-500"
+              className="relative w-full max-w-[95%] sm:max-w-[600px] md:max-w-[800px] bg-surface/90 border border-accent/50 rounded-3xl shadow-xl p-6 sm:p-8 md:p-10 flex flex-col justify-between transition-transform duration-500"
               style={{ boxShadow: `0 0 40px ${exp.color}40` }}
             >
               <div>
                 <h2
                   className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3"
-                  style={{ color: exp.color }}
                 >
-                  {exp.role}
+                  <span className="text-gradient">{exp.role}</span>
                 </h2>
-                <p className="text-sm sm:text-base md:text-lg text-white mb-4">
+                <p className="text-sm sm:text-base md:text-lg text-accent-2 mb-4">
                   {exp.period}
                 </p>
-                <p className="text-gray-400 text-sm sm:text-base md:text-lg leading-relaxed">
+                <p className="text-muted text-sm sm:text-base md:text-lg leading-relaxed">
                   {exp.desc}
                 </p>
               </div>
@@ -177,7 +177,7 @@ const Experience = () => {
                 {exp.skills.map((skill, index) => (
                   <span
                     key={index}
-                    className="px-3 sm:px-4 py-1 sm:py-2 text-xs sm:text-sm md:text-base rounded-full border border-[#00FF7F] bg-[#00FF7F]/10 text-white"
+                    className="px-3 sm:px-4 py-1 sm:py-2 text-xs sm:text-sm md:text-base rounded-full border border-accent/50 bg-accent/10 text-fg"
                   >
                     {skill}
                   </span>

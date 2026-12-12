@@ -1,6 +1,48 @@
 @import "tailwindcss";
+
+/* ===== Design tokens: change the palette here ===== */
+@theme {
+  --color-ink: #0A0B14;          /* page background */
+  --color-surface: #12142A;      /* cards / panels */
+  --color-surface-2: #1B1F3B;    /* raised tiles */
+  --color-line: #2A2F55;         /* borders */
+  --color-accent: #7C5CFF;       /* primary violet */
+  --color-accent-light: #A78BFA; /* violet for text on dark */
+  --color-accent-2: #22D3EE;     /* secondary cyan */
+  --color-paper: #F5F4FF;        /* light section background */
+  --color-fg: #E7E9F5;           /* main text on dark */
+  --color-muted: #9AA0BC;        /* secondary text on dark */
+}
+
 html,body{
-  background-color:#000;
+  background-color: var(--color-ink);
+  color: var(--color-fg);
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--color-ink); }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--color-accent), var(--color-accent-2));
+  border-radius: 10px;
+  border: 2px solid var(--color-ink);
+}
+html { scrollbar-color: var(--color-accent) var(--color-ink); }
+
+/* Signature gradients */
+.text-gradient {
+  background: linear-gradient(90deg, var(--color-accent-light) 0%, var(--color-accent) 45%, var(--color-accent-2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.bg-brand-gradient {
+  background: linear-gradient(120deg, var(--color-accent) 0%, #5B4CF0 55%, #0891B2 100%);
 }
 @font-face {
   font-family: 'PPNeueMontreal-regular';

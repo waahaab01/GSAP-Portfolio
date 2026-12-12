@@ -34,8 +34,8 @@ const Contact = () => {
       id="contact"
       className="w-full h-screen    flex flex-col items-center justify-center"
     >
-      <div className="md:w-[96%] w-full h-[95%] flex flex-col items-center justify-center   m-auto md:p-5 rounded-xl  bg-[#00FF7F] overflow-hidden">
-        <h1 className="heading px-4  md:text-8xl flex text-3xl text-black gap-1  flex-wrap md:gap-x-5 w-[96%] m-auto">
+      <div className="md:w-[96%] w-full h-[95%] flex flex-col items-center justify-center   m-auto md:p-5 rounded-xl  bg-brand-gradient overflow-hidden">
+        <h1 className="heading px-4  md:text-8xl flex text-3xl text-white gap-1  flex-wrap md:gap-x-5 w-[96%] m-auto">
           {text.map((word, i) => (
             <motion.span
               key={i}
@@ -50,7 +50,7 @@ const Contact = () => {
           ))}
         </h1>
 
-        <div className="md:w-[85%] w-full  m-auto h-[68%] flex gap-5 md:flex-row flex-col md:text-xl heading items-center justify-around  text-black ">
+        <div className="md:w-[85%] w-full  m-auto h-[68%] flex gap-5 md:flex-row flex-col md:text-xl heading items-center justify-around  text-white ">
           <div className=" w-full md:w-[20%] flex flex-row gap-2     justify-center md:flex-col   ">
             {socials.map((social, i) => (
               <motion.div
@@ -93,8 +93,8 @@ const Contact = () => {
           </div>
 
           <div className="  relative w-full  md:w-[50%] h-[100%]     ">
-            <div className=" bobRev md:w-full w-[80%] m-auto  top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-full absolute z-1   rounded-full   border"></div>
-            <div className=" bobround  md:w-full w-[80%] h-full absolute z-2 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2   rounded-full   border"></div>
+            <div className=" bobRev md:w-full w-[80%] m-auto  top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-full absolute z-1   rounded-full   border border-white/60"></div>
+            <div className=" bobround  md:w-full w-[80%] h-full absolute z-2 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2   rounded-full   border border-white/60"></div>
             <div className=" absolute top-1/2 left-1/2 z-3 w-[65%] md:w-1/2 -translate-x-1/2 -translate-y-1/2  rounded-full overflow-hidden">
               <img src={img} alt="w-full h-full object-cover " />
             </div>
@@ -105,7 +105,7 @@ const Contact = () => {
               onClick={() =>
                 (window.location.href = "mailto:waahaab7233@gmail.com")
               }
-              className="border semiheading-h1 bg-black text-[#00FF7F] px-7 py-3 flex items-center justify-center gap-1 rounded-full"
+              className="border border-white/20 semiheading-h1 bg-ink text-accent-light hover:bg-white hover:text-accent transition-colors duration-300 px-7 py-3 flex items-center justify-center gap-1 rounded-full"
             >
               <CiMail /> Email
             </button>
@@ -115,7 +115,7 @@ const Contact = () => {
                   "https://wa.me/923010146619?text=Hi%20Wahab,%20I%20want%20to%20connect"
                 )
               }
-              className="border semiheading-h1  bg-black text-[#00FF7F] px-6 py-3 flex items-center justify-center gap-1 rounded-full"
+              className="border border-white/20 semiheading-h1  bg-ink text-accent-light hover:bg-white hover:text-accent transition-colors duration-300 px-6 py-3 flex items-center justify-center gap-1 rounded-full"
             >
               <FaWhatsapp /> WhatsApp
             </button>
