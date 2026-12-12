@@ -1,0 +1,35 @@
+export const experience = [
+  {
+    year: "2026",
+    role: "Senior Frontend Developer",
+    period: "Oct 2025 — Present",
+    place: "KarayDaar.com · Core Marketplace Architecture · Lahore",
+    text: "Architected high-performance interfaces with Next.js 15, TypeScript and Tailwind CSS, cutting load times by 38%. Restructured global state with Zustand and TanStack Query, and standardised versioned REST API (v1/v2) consumption.",
+    tags: ["Next.js 15", "TypeScript", "Zustand", "TanStack Query", "SEO"],
+    current: true,
+  },
+  {
+    year: "2025",
+    role: "MERN Stack Developer",
+    period: "Mar 2025 — Sep 2025",
+    place: "Nano Bit World · Full-Stack SaaS Applications · Lahore",
+    text: "Shipped production full-stack modules, built live notification and messaging pipelines with Socket.io and role-based JWT, and cut high-volume endpoint latency by 25%.",
+    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Socket.io"],
+  },
+  {
+    year: "2023",
+    role: "React.js Developer",
+    period: "Dec 2023 — Feb 2025",
+    place: "Nano Bit World · Frontend Engineering · Lahore",
+    text: "Converted high-fidelity Figma design systems into pixel-perfect, responsive components, and managed client state with Redux Toolkit and custom hooks for pagination and third-party services.",
+    tags: ["React.js", "Tailwind CSS", "Material UI", "Redux Toolkit"],
+  },
+  {
+    year: "2021",
+    role: "BS Computer Science",
+    period: "Oct 2021 — Jul 2025",
+    place: "Lahore Garrison University · Lahore",
+    text: "Where it started: computer science fundamentals, alongside building real products from day one.",
+    tags: [],
+  },
+];
