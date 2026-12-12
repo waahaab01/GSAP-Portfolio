@@ -24,13 +24,13 @@ const Home = () => {
   return (
     <div
       ref={containerRef}
-      className="w-full min-h-screen flex flex-col items-center justify-center bg-black relative overflow-hidden"
+      className="w-full min-h-screen flex flex-col items-center justify-center bg-ink relative overflow-hidden"
     >
       {isMobile && (
         <motion.img
           src="/pfp.png"
           alt="profile"
-          className="floating-img w-38 h-38 my-8 rounded-full border-2 border-[#00FF7F] shadow-[0_0_20px_#00FF7F]"
+          className="floating-img w-38 h-38 my-8 rounded-full border-2 border-accent shadow-[0_0_30px_rgba(124,92,255,0.6)]"
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.2, delay: 1.5 }}
@@ -46,10 +46,10 @@ const Home = () => {
             animate="visible"
             transition={{ duration: 2, ease: "easeIn" }}
             className={`frontend text-5xl md:text-9xl font-bold uppercase ${
-              isMobile ? "text-center text-[#00FF7F]" : "pl-5 text-[#00FF7F]"
+              isMobile ? "text-center" : "pl-5"
             }`}
           >
-            Frontend
+            <span className="text-gradient">Frontend</span>
           </motion.h1>
         </div>
 
@@ -62,8 +62,8 @@ const Home = () => {
             transition={{ duration: 2, ease: "easeInOut" }}
             className={`developer text-5xl md:text-9xl font-bold uppercase ${
               isMobile
-                ? "text-center text-gray-400"
-                : "text-right w-full pr-8 text-gray-500"
+                ? "text-center text-muted"
+                : "text-right w-full pr-8 text-muted/80"
             }`}
           >
             Developer
@@ -77,8 +77,8 @@ const Home = () => {
           transition={{ duration: 0.6, ease: "easeOut", delay: 2 }}
           className={`pt-4 ${
             isMobile
-              ? "text-center w-[90%] text-base font-medium text-gray-300"
-              : "w-[82%] m-auto text-sm md:text-lg text-right font-semibold text-gray-300"
+              ? "text-center w-[90%] text-base font-medium text-fg/80"
+              : "w-[82%] m-auto text-sm md:text-lg text-right font-semibold text-fg/80"
           }`}
         >
           Driven by curiosity, creativity, and a commitment <br /> to crafting
@@ -94,13 +94,13 @@ const Home = () => {
                 section.scrollIntoView({ behavior: "smooth" });
               }
             }}
-            className="mt-10 px-6 py-3 rounded-full text-black font-semibold bg-[#00FF7F] shadow-[0_0_20px_#00FF7F] hover:shadow-[0_0_35px_#00FF7F] transition-all duration-300"
+            className="mt-10 px-6 py-3 rounded-full text-white font-semibold bg-brand-gradient shadow-[0_0_20px_rgba(124,92,255,0.5)] hover:shadow-[0_0_35px_rgba(34,211,238,0.6)] transition-all duration-300"
           >
             Explore My Work
           </motion.button>
         )}
 
-        <hr className="border-[#00FF88] border-2 w-32 md:w-80 mt-10 mb-10 rounded-full shadow-[0_0_15px_#00FF88]" />
+        <div className="h-1 bg-brand-gradient w-32 md:w-80 mt-10 mb-10 rounded-full shadow-[0_0_15px_rgba(124,92,255,0.6)]" />
       </div>
     </div>
   );

@@ -85,15 +85,15 @@ const Navbar = () => {
       {/* Navbar */}
       <nav
         ref={navbarRef}
-        className="fixed top-0 left-0 z-50 w-full bg-black/90 backdrop-blur-md px-8 lg:px-20 shadow-[0_0_20px_#00FF7F33] transition-all duration-500"
+        className="fixed top-0 left-0 z-50 w-full bg-ink/80 backdrop-blur-md px-8 lg:px-20 border-b border-line/60 shadow-[0_4px_30px_rgba(124,92,255,0.15)] transition-all duration-500"
       >
         <div className="flex justify-between items-center py-2">
           {/* Logo */}
           <div
             onClick={() => handleScrollTo("home")}
-            className="cursor-pointer text-gray-300 text-2xl font-extrabold tracking-wide hover:text-[#00FF7F] transition"
+            className="cursor-pointer text-fg text-2xl font-extrabold tracking-wide hover:text-accent-light transition"
           >
-            WA.Coder
+            WA<span className="text-gradient">.Coder</span>
           </div>
 
           {/* Menu icon */}
@@ -102,12 +102,12 @@ const Navbar = () => {
             className="menubar flex flex-col gap-1.5 cursor-pointer"
           >
             <span
-              className={`inline-block w-8 lg:w-10 h-0.5 bg-gray-300 transition-all duration-300 origin-center ${
+              className={`inline-block w-8 lg:w-10 h-0.5 bg-fg transition-all duration-300 origin-center ${
                 menuOpen ? "rotate-45 translate-y-[6px]" : ""
               }`}
             ></span>
             <span
-              className={`inline-block w-8 lg:w-10 h-0.5 bg-gray-300 transition-all duration-300 origin-center ${
+              className={`inline-block w-8 lg:w-10 h-0.5 bg-fg transition-all duration-300 origin-center ${
                 menuOpen ? "-rotate-45 -translate-y-[6px]" : ""
               }`}
             ></span>
@@ -117,7 +117,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`fixed z-40 inset-0 bg-black text-gray-300 flex flex-col items-center justify-center text-5xl font-semibold gap-5 transition-transform duration-700 ${
+        className={`fixed z-40 inset-0 bg-ink text-fg flex flex-col items-center justify-center text-5xl font-semibold gap-5 transition-transform duration-700 ${
           menuOpen ? "translate-y-0" : "-translate-y-full"
         }`}
       >
@@ -125,7 +125,7 @@ const Navbar = () => {
           <button
             key={item}
             onClick={() => handleScrollTo(item)}
-            className="hover:text-[#00FF7F] hover:scale-110 transition-transform duration-300 capitalize"
+            className="hover:text-accent-light hover:scale-110 transition-transform duration-300 capitalize"
           >
             {item}
           </button>
@@ -135,7 +135,7 @@ const Navbar = () => {
           ref={cvButtonRef}
           href="/resume.pdf"
           download
-          className="px-8 py-3 border-b-2 border-[#00FF7F] text-[#00FF7F] text-3xl tracking-wide rounded-md hover:bg-[#00FF7F] hover:text-black transition-all duration-300"
+          className="px-8 py-3 border-b-2 border-accent text-accent-light text-3xl tracking-wide rounded-md hover:bg-accent hover:text-white transition-all duration-300"
         >
           Download CV
         </a>
