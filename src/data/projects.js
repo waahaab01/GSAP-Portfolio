@@ -1,4 +1,4 @@
-// `image: null` renders a designed placeholder until a screenshot is added.
+// Screenshots live in /public/images/projects.
 export const featuredProjects = [
   {
     title: "The Flohh",
@@ -9,12 +9,12 @@ export const featuredProjects = [
     cta: "Visit live app",
   },
   {
-    title: "PreConstruction Estimation",
-    text: "A collaborative estimation engine with real-time client–admin bidding chat, automated quote workflows and analytics dashboards.",
-    tags: ["React.js", "Node.js", "Socket.io", "MongoDB"],
-    image: null,
-    url: "https://preconstructionestimation.com/",
-    cta: "Visit live app",
+    title: "FxAlgoHub Landing Page",
+    text: "Landing page for a MetaTrader Expert Advisor and indicator marketplace: animated trading-chart hero, live market-session bar and a fast, SEO-ready build scoring 98 on Lighthouse performance.",
+    tags: ["Next.js", "TypeScript", "Tailwind", "Core Web Vitals", "SEO"],
+    image: "/images/projects/fxalgohub.webp",
+    url: "https://fxalgohub.vercel.app/",
+    cta: "Visit live site",
   },
   {
     title: "Benzifi Landing Page",
